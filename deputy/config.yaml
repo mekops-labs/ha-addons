@@ -1,5 +1,5 @@
 name: "Deputy"
-version: 0.22.0-rc.3
+version: 0.22.0-rc.4
 slug: "deputy"
 description: "WANTED control plane — manage Sheriff edge devices, with HA MQTT Discovery"
 url: "https://gitlab.com/mekops/wanted/deputy"
