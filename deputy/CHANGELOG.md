@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.22.0-rc.6 (2026-12-30)
+
+### Build
+
+- Tracks [Deputy v0.22.0-rc.6](https://gitlab.com/mekops/wanted/deputy/-/blob/v0.22.0-rc.6/CHANGELOG.md).
+
 ## 0.22.0-rc.5 (2026-12-30)
 
 ### Build
