@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.22.0-rc.9 (2027-01-01)
+
+### Build
+
+- Tracks [Deputy v0.22.0-rc.9](https://gitlab.com/mekops/wanted/deputy/-/blob/v0.22.0-rc.9/CHANGELOG.md).
+
 ## 0.22.0-rc.8 (2026-12-31)
 
 ### Build
